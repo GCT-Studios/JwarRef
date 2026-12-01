@@ -1,5 +1,5 @@
 ---
-cost: "1"
+cost: 1
 timing: Active
 subject: Personal
 tags: 
