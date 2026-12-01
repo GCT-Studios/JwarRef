@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+extends: quartz.config.yaml
+configuration:
+  pageTitle: JwarRef
+  pageTitleSuffix: " local test"
+plugins:
+  - source: github:quartz-community/og-image
+    enabled: false

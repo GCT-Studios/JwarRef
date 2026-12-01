@@ -63,7 +63,7 @@ plugins:
         dark: github-dark
       keepBackground: false
     order: 20
-  - source: github:quartz-community/obsidian-flavored-markdown
+  - source: "@quartz-community/obsidian-flavored-markdown"
     enabled: true
     options:
       comments: true
@@ -78,6 +78,7 @@ plugins:
       enableYouTubeEmbed: true
       enableVideoEmbed: true
       enableCheckbox: true
+      blockWrappers: true
     order: 30
   - source: github:quartz-community/github-flavored-markdown
     enabled: true
