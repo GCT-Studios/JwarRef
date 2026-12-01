@@ -6,6 +6,9 @@ range: 6
 limitations:
   - noBtB
 tags:
+  - feat
+  - Active
+  - Target
 ---
 Remove a Void Counter from your Blessings of the Void Communal Card.
 If you do, perform an Opposed Ki Test with the Target.

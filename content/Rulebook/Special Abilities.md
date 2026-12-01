@@ -69,6 +69,7 @@ A model that gains a special ability by any means can only use that ability for 
 ![[Sweep Defence]]
 
 ![[Throw Defence]]
+
 # Exceptional Attacks & Defences
 Some techniques are only known to a few Masters of the sword or fist. Exceptional attacks and defences are detailed on individual profile cards; a few examples are detailed below.
 
